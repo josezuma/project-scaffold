@@ -1,9 +1,1 @@
-<div align=center><h1>project-scaffold</h1><p><em>Scaffold new projects from templates. Creates README, LICENSE, .gitignore, CI, and folder structure in one command.</em></p><p><a href=LICENSE><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt=License></a></p><p><strong>Author:</strong> <a href=https://github.com/josezuma>Jose Zuma</a></p></div>---
-
-## Quick Start
-
-
-
-## License
-
-MIT © 2026 Jose Zuma
+<div align=center><h1>project-scaffold</h1><p><em>A CLI tool.</em></p><p><a href=LICENSE><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt=License></a></p><p><strong>Author:</strong> <a href=https://github.com/josezuma>Jose Zuma</a></p></div>\n\n## Quick Start\n\n```bash\ngit clone https://github.com/josezuma/project-scaffold.git\ncd project-scaffold\npython3 scripts/cli.py --help\n```\n\n## License\n\nMIT © 2026 Jose Zuma\n

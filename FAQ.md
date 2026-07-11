@@ -1,10 +1,1 @@
-# FAQ
-
-## What is project-scaffold?
-Scaffold new projects from templates. Creates README, LICENSE, .gitignore, CI, and folder structure in one command.
-
-## Dependencies?
-Python stdlib only.
-
-## Author
-Jose Zuma
+# FAQ\n\n## What is project-scaffold?\nCLI tool.\n\n## Dependencies?\nPython stdlib only.\n\n## Author\nJose Zuma\n

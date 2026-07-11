@@ -1,4 +1,1 @@
-# Changelog
-
-## 1.0.0
-- Initial release
+# Changelog\n\n## 1.0.0\n- Initial release\n
